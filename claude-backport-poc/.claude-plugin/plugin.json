@@ -1,0 +1,8 @@
+{
+	"name": "claude-backport",
+	"description": "Backport upstream patches to RHEL/CentOS dist-git packages",
+	"version": "0.1.0",
+	"author": {
+		"name": "lbarczio"
+	}
+}

@@ -1,0 +1,13 @@
+{
+    "name": "claude-backport-poc",
+    "owner": {
+        "name": "lbarczio"
+    },
+    "plugins": [
+        {
+            "name": "claude-backport",
+            "source": "./claude-backport-poc/",
+            "description": "Backport upstream patches to RHEL/CentOS dist-git packages"
+        }
+    ]
+}
